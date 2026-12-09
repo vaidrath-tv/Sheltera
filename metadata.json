@@ -1,0 +1,8 @@
+{
+  "name": "PawTrack — AnimalCare Shelter Management",
+  "description": "Smart digital animal shelter management platform for tracking rescues, animal profiles, veterinary medical records, adoptions, volunteers, inventory, donations, analytics, and Gemini-powered shelter assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
